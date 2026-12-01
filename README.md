@@ -20,7 +20,7 @@
 
 # Hi, I'm Ranvijay Singh 👋
 
-### Data Analyst • Data Science & AI Automation Engineer
+### Senior Data Analyst • Data Science & AI Automation Engineer
 
 I'm a Data Analyst transitioning into **Data Science & AI Automation**, with hands-on experience in building ETL pipelines, analytics dashboards, AI-powered document processing, and business workflow automation across healthcare and FMCG domains.
 
